@@ -1,0 +1,6 @@
+"name": "h100"
+"type": "xpu"
+"memory-type": "gddr"
+"peak-compute": 989.4 # TFLOPS
+"peak-bandwidth": 0.75 # TB/s
+"num-channels": 24

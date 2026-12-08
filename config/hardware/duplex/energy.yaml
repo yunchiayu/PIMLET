@@ -1,0 +1,8 @@
+DRAM:
+  energy:
+    RD_PIM: 3.29 # pJ/bit, including the buffer-die data path
+SRAM:
+  energy: 0.000425 # pJ/bit per access
+PIM-MAC:
+  energy: 0.32 # pJ/MAC
+COMMUNICATION: 1.3 # pJ/bit of external input or output

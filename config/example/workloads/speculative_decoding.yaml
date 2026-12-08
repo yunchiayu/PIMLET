@@ -1,0 +1,10 @@
+model_config_path: ../../model/qwen-3-32b/qwen-3-32b.json
+batch_size: 4
+input_seq_len: 2048
+max_gen_len: 512
+
+decode:
+  mode: speculative
+  verification_length: 3
+  acceptance_table_path: ../../model/qwen-3-32b/speculative_decoding_eagle3.json
+  acceptance_source: HE

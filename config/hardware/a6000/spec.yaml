@@ -1,0 +1,6 @@
+"name": "a6000"
+"type": "xpu"
+"memory-type": "gddr"
+"peak-compute": 309.7 # TFLOPS
+"peak-bandwidth": 0.75 # TB/s
+"memory-capacity-gib": 48 # Nominal GB interpreted as GiB for capacity experiments

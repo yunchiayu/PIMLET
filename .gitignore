@@ -1,0 +1,21 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.venv/
+.coverage
+build/
+dist/
+tmp/
+/results/
+
+# Model and generated artifacts
+*.ckpt
+*.pt
+*.pth
+*.png
+*.npz
+
+# Local HotSpot build artifacts
+/src/pimlet_cost/thermal_simulator/bin/*
+!/src/pimlet_cost/thermal_simulator/bin/README.md

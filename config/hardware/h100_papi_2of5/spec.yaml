@@ -1,0 +1,5 @@
+name: h100_papi_2of5
+type: xpu
+memory-type: hbm
+peak-compute: 989.4 # TFLOP/s
+peak-bandwidth: 1.3408 # TB/s, two fifths of the H100 interface

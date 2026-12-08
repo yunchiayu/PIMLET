@@ -1,0 +1,91 @@
+DRAM:
+  "1y-nm":
+    power: # mWatt (bank I/O = 256 bits)
+      ACT: 66.3 # per-bank ACT power
+      RD: 553.15 # per-bank RD power
+      WR: 438.15 # per-bank WR power
+      ACT_STBY: 0.0 #263.75 # per-PIMLET ACT_STBY power
+    energy: # pJ (bank I/O = 256 bits)
+      ACT: 2950.35 # ACT_power * tRC = 66.3 * 44.5 = 2950.35 pJ/cmd
+      RD: 2.7 # RD_power * tBL / GDL = 553.15*1.25/256 = 2.7 pJ/bit
+      WR: 2.67 # WR_power * tBL /GDL = 438.15*1.25/256 = 2.67 pJ/bit
+      RD_PIM: 0.44 # pJ/bit: from AttAcc, ASPLOS'24
+      WR_PIM: 0.44 # pJ/bit: from AttAcc, ASPLOS'24
+    energy_table: # bank-IO-width: energy (pJ/cmd or pJ/bit)
+      ACT: {128: 2948.00, 256: 2950.35, 512: 2955.06, 1024: 2964.48} # pJ/cmd
+      RD:  {128: 2.71, 256: 2.70, 512: 2.74, 1024: 2.85} # pJ/bit
+      WR:  {128: 2.68, 256: 2.67, 512: 2.72, 1024: 2.85} # pJ/bit
+      RD_PIM: {128: 0.4724, 256: 0.4400, 512: 0.4310, 1024: 0.4410} # pJ/bit
+      WR_PIM: {128: 0.4724, 256: 0.4400, 512: 0.4310, 1024: 0.4410} # pJ/bit
+
+SRAM:
+  "7nm":
+    energy: # pJ/bit
+      RD: 0.008875
+      WR: 0.008875
+  "10nm":
+    energy: # pJ/bit
+      RD: 0.0125
+      WR: 0.0125
+  "14nm":
+    energy: # pJ/bit
+      RD: 0.016125
+      WR: 0.016125
+PU:
+  "7nm":
+    energy: # pJ/MAC
+      fp16: # cycle_time: energy (pJ/MAC)
+        1: 0.604 # MUL + ADD = 0.349 + 0.255 = 0.604 pJ/MAC
+  "10nm":
+    energy: # pJ/MAC
+      fp16: # cycle_time: energy (pJ/MAC)
+        1: 0.922 # MUL + ADD = 0.511+ 0.411 = 0.922 pJ/MAC
+  "14nm":
+    energy: # pJ/MAC
+      fp16: # cycle_time: energy (pJ/MAC)
+        1: 1.359 # MUL + ADD = 0.757 + 0.602 = 1.359 pJ/MAC
+chiplet:
+  energy: # pJ/bit (bank I/O = 256 bits)
+    bank_center_read: 0.04987
+    bank_center_write: 0.09159
+    center_to_center: 0.03369
+    center_to_compute: 0.09611
+    compute_to_center: 0.09611
+  energy_table: # pJ/bit # pJ/bit = 0.5 * C * V^2
+    bank_center_read:  {128: 0.09753, 256: 0.04987, 512: 0.04841, 1024: 0.06873}
+    bank_center_write: {128: 0.13925, 256: 0.09159, 512: 0.09013, 1024: 0.11045}
+    center_to_center:  {128: 0.03369, 256: 0.03369, 512: 0.03369, 1024: 0.03369}
+    center_to_compute: {128: 0.09271, 256: 0.09611, 512: 0.09013, 1024: 0.14364}
+    compute_to_center: {128: 0.09271, 256: 0.09611, 512: 0.09013, 1024: 0.14364}
+
+SIMD:
+  "7nm":
+    energy: # pJ/op
+      fp16:
+        1: # cycle time = 1 ns
+          MUL: 0.349
+          ADD: 0.255
+          DIV: 0.503
+          EXP: 0.520
+          COMP: 0.143
+  "10nm":
+    energy: # pJ/op
+      fp16:
+        1: # cycle time = 1 ns
+          MUL: 0.511
+          ADD: 0.411
+          DIV: 0.739
+          EXP: 0.837
+          COMP: 0.210
+  "14nm":
+    energy: # pJ/op
+      fp16:
+        1: # cycle time = 1 ns
+          MUL: 0.757
+          ADD: 0.602
+          DIV: 1.012
+          EXP: 1.046
+          COMP: 0.288
+
+DQ:
+  energy: 5.5 # pJ/bit

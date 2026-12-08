@@ -1,0 +1,11 @@
+Logic:
+  cycle_time: 1.0  # ns
+
+DRAM:
+  cycle_time: 0.5  # ns
+  timing_constants:  # DRAM cycles
+    nCCD: 2
+    nRTP: 12
+    nRP: 32
+    nRCDRD: 36
+    nWR: 33

@@ -1,0 +1,19 @@
+label: "#MACs/GEMM"
+reference: macs-512
+palette: ["#C084FC","#A855F7","#9333EA","#7E22CE","#581C87"]
+designs:
+  - id: macs-128
+    value: 128
+    topology: {num_pu_rows: 4}
+  - id: macs-256
+    value: 256
+    topology: {num_pu_rows: 8}
+  - id: macs-512
+    value: 512
+    topology: {num_pu_rows: 16}
+  - id: macs-1024
+    value: 1024
+    topology: {num_pu_rows: 32}
+  - id: macs-2048
+    value: 2048
+    topology: {num_pu_rows: 64}

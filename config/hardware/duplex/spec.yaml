@@ -1,0 +1,8 @@
+name: duplex
+type: pim
+memory-type: hbm
+num-stacks: 5
+peak-compute: 107.264 # TFLOP/s per device
+peak-pim-bandwidth: 13.408 # TB/s per device, resident weights and KV
+peak-bandwidth: 3.35 # TB/s per device, external I/O
+memory-capacity-gib: 80

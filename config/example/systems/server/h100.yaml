@@ -1,0 +1,24 @@
+hardware:
+  h100:
+    kind: xpu
+    profile: ../../../hardware/h100
+    num-device: 1
+
+mapping:
+  prefill:
+    gemm: [h100]
+    attention: [h100]
+  decode:
+    gemm: [h100]
+    attention: [h100]
+
+workload:
+  decode:
+    softmax: exclude
+
+scheduling:
+  prefill-decode-scheduling: sequential
+  channel-parallelism:
+    pipeline_parallelism: 1
+  device-parallelism:
+    tensor_parallelism: 1

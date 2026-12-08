@@ -1,0 +1,5 @@
+"name": "a6000_lpddr"
+"type": "xpu"
+"memory-type": "lpddr"
+"peak-compute": 309.7 # TFLOPS
+"peak-bandwidth": 0.3 # TB/s

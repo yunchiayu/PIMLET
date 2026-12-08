@@ -1,0 +1,6 @@
+name: h100_2x
+type: xpu
+memory-type: hbm
+peak-compute: 1978.8 # TFLOP/s per modeled stage
+peak-bandwidth: 6.704 # TB/s per modeled stage
+memory-capacity-gib: 160

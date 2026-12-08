@@ -1,0 +1,1410 @@
+{
+    "PimletA": {
+        "7": {
+            "128": {
+                "32": {
+                    "result": true,
+                    "max_logic_temp_C": 50.960000000000036,
+                    "max_mem_temp_C": 51.129999999999995,
+                    "total_power_W": 12.17768362063832,
+                    "total_area_cm2": 2.2045878286101086
+                },
+                "64": {
+                    "result": true,
+                    "max_logic_temp_C": 52.31,
+                    "max_mem_temp_C": 52.32000000000005,
+                    "total_power_W": 14.65166762063832,
+                    "total_area_cm2": 2.2045878286101086
+                },
+                "128": {
+                    "result": true,
+                    "max_logic_temp_C": 55.01000000000005,
+                    "max_mem_temp_C": 54.700000000000045,
+                    "total_power_W": 19.59963562063832,
+                    "total_area_cm2": 2.2045878286101086
+                },
+                "256": {
+                    "result": true,
+                    "max_logic_temp_C": 60.420000000000016,
+                    "max_mem_temp_C": 59.47000000000003,
+                    "total_power_W": 29.495571620638316,
+                    "total_area_cm2": 2.2045878286101086
+                },
+                "512": {
+                    "result": true,
+                    "max_logic_temp_C": 71.24000000000001,
+                    "max_mem_temp_C": 69.01000000000005,
+                    "total_power_W": 49.287443620638314,
+                    "total_area_cm2": 2.2045878286101086
+                },
+                "1024": {
+                    "result": true,
+                    "max_logic_temp_C": 92.63,
+                    "max_mem_temp_C": 87.96000000000004,
+                    "total_power_W": 88.87118762063832,
+                    "total_area_cm2": 2.2305383901125886
+                },
+                "2048": {
+                    "result": false,
+                    "max_logic_temp_C": 128.61,
+                    "max_mem_temp_C": 122.99000000000001,
+                    "total_power_W": 168.0386756206383,
+                    "total_area_cm2": 2.637984632353526
+                },
+                "4096": {
+                    "result": false,
+                    "max_logic_temp_C": 191.65000000000003,
+                    "max_mem_temp_C": 186.62,
+                    "total_power_W": 326.37365162063827,
+                    "total_area_cm2": 3.5321979875464886
+                }
+            },
+            "256": {
+                "32": {
+                    "result": true,
+                    "max_logic_temp_C": 54.04000000000002,
+                    "max_mem_temp_C": 54.51000000000005,
+                    "total_power_W": 18.962483700368246,
+                    "total_area_cm2": 2.332839527815748
+                },
+                "64": {
+                    "result": true,
+                    "max_logic_temp_C": 55.35000000000002,
+                    "max_mem_temp_C": 55.69,
+                    "total_power_W": 21.436467700368244,
+                    "total_area_cm2": 2.332839527815748
+                },
+                "128": {
+                    "result": true,
+                    "max_logic_temp_C": 57.97000000000003,
+                    "max_mem_temp_C": 58.04000000000002,
+                    "total_power_W": 26.384435700368243,
+                    "total_area_cm2": 2.332839527815748
+                },
+                "256": {
+                    "result": true,
+                    "max_logic_temp_C": 63.210000000000036,
+                    "max_mem_temp_C": 62.73000000000002,
+                    "total_power_W": 36.28037170036825,
+                    "total_area_cm2": 2.332839527815748
+                },
+                "512": {
+                    "result": true,
+                    "max_logic_temp_C": 73.70000000000005,
+                    "max_mem_temp_C": 72.13,
+                    "total_power_W": 56.07224370036825,
+                    "total_area_cm2": 2.332839527815748
+                },
+                "1024": {
+                    "result": true,
+                    "max_logic_temp_C": 94.54000000000002,
+                    "max_mem_temp_C": 90.72000000000003,
+                    "total_power_W": 95.65598770036823,
+                    "total_area_cm2": 2.3587940046787486
+                },
+                "2048": {
+                    "result": false,
+                    "max_logic_temp_C": 131.43,
+                    "max_mem_temp_C": 126.14000000000004,
+                    "total_power_W": 174.82347570036822,
+                    "total_area_cm2": 2.690909580500504
+                },
+                "4096": {
+                    "result": false,
+                    "max_logic_temp_C": 193.8,
+                    "max_mem_temp_C": 189.28000000000003,
+                    "total_power_W": 333.15845170036823,
+                    "total_area_cm2": 3.585257852530155
+                }
+            },
+            "512": {
+                "32": {
+                    "result": true,
+                    "max_logic_temp_C": 60.72000000000003,
+                    "max_mem_temp_C": 61.75,
+                    "total_power_W": 34.697353859925464,
+                    "total_area_cm2": 2.8648468448021776
+                },
+                "64": {
+                    "result": true,
+                    "max_logic_temp_C": 61.93000000000001,
+                    "max_mem_temp_C": 62.879999999999995,
+                    "total_power_W": 37.171337859925465,
+                    "total_area_cm2": 2.8648468448021776
+                },
+                "128": {
+                    "result": true,
+                    "max_logic_temp_C": 64.37,
+                    "max_mem_temp_C": 65.15000000000003,
+                    "total_power_W": 42.11930585992547,
+                    "total_area_cm2": 2.8648468448021776
+                },
+                "256": {
+                    "result": true,
+                    "max_logic_temp_C": 69.23000000000002,
+                    "max_mem_temp_C": 69.67000000000002,
+                    "total_power_W": 52.01524185992546,
+                    "total_area_cm2": 2.8648468448021776
+                },
+                "512": {
+                    "result": true,
+                    "max_logic_temp_C": 78.97000000000003,
+                    "max_mem_temp_C": 78.73000000000002,
+                    "total_power_W": 71.80711385992548,
+                    "total_area_cm2": 2.8648468448021776
+                },
+                "1024": {
+                    "result": false,
+                    "max_logic_temp_C": 98.28000000000003,
+                    "max_mem_temp_C": 96.72000000000003,
+                    "total_power_W": 111.39085785992546,
+                    "total_area_cm2": 2.8908076422205284
+                },
+                "2048": {
+                    "result": false,
+                    "max_logic_temp_C": 136.69,
+                    "max_mem_temp_C": 132.32000000000005,
+                    "total_power_W": 190.55834585992545,
+                    "total_area_cm2": 2.942729237057231
+                },
+                "4096": {
+                    "result": false,
+                    "max_logic_temp_C": 198.05,
+                    "max_mem_temp_C": 194.06,
+                    "total_power_W": 348.8933218599255,
+                    "total_area_cm2": 3.785669373701163
+                }
+            },
+            "1024": {
+                "32": {
+                    "result": true,
+                    "max_logic_temp_C": 73.40000000000003,
+                    "max_mem_temp_C": 74.96000000000004,
+                    "total_power_W": 70.90127797825197,
+                    "total_area_cm2": 4.31771501708051
+                },
+                "64": {
+                    "result": true,
+                    "max_logic_temp_C": 74.45000000000005,
+                    "max_mem_temp_C": 75.97000000000003,
+                    "total_power_W": 73.37526197825197,
+                    "total_area_cm2": 4.31771501708051
+                },
+                "128": {
+                    "result": true,
+                    "max_logic_temp_C": 76.55000000000001,
+                    "max_mem_temp_C": 77.98000000000002,
+                    "total_power_W": 78.32322997825197,
+                    "total_area_cm2": 4.31771501708051
+                },
+                "256": {
+                    "result": true,
+                    "max_logic_temp_C": 80.84000000000003,
+                    "max_mem_temp_C": 82.08000000000004,
+                    "total_power_W": 88.21916597825197,
+                    "total_area_cm2": 4.2917387981248325
+                },
+                "512": {
+                    "result": true,
+                    "max_logic_temp_C": 89.26000000000005,
+                    "max_mem_temp_C": 90.14000000000004,
+                    "total_power_W": 108.01103797825196,
+                    "total_area_cm2": 4.2917387981248325
+                },
+                "1024": {
+                    "result": false,
+                    "max_logic_temp_C": 105.93,
+                    "max_mem_temp_C": 106.11000000000001,
+                    "total_power_W": 147.59478197825197,
+                    "total_area_cm2": 4.31771501708051
+                },
+                "2048": {
+                    "result": false,
+                    "max_logic_temp_C": 138.95000000000005,
+                    "max_mem_temp_C": 137.81,
+                    "total_power_W": 226.76226997825194,
+                    "total_area_cm2": 4.369667454991864
+                },
+                "4096": {
+                    "result": false,
+                    "max_logic_temp_C": 203.10000000000002,
+                    "max_mem_temp_C": 199.59000000000003,
+                    "total_power_W": 385.0972459782519,
+                    "total_area_cm2": 4.523259293820704
+                }
+            }
+        },
+        "10": {
+            "128": {
+                "32": {
+                    "result": true,
+                    "max_logic_temp_C": 51.670000000000016,
+                    "max_mem_temp_C": 51.76000000000005,
+                    "total_power_W": 13.48430762063832,
+                    "total_area_cm2": 2.2041740257808056
+                },
+                "64": {
+                    "result": true,
+                    "max_logic_temp_C": 53.74000000000001,
+                    "max_mem_temp_C": 53.58000000000004,
+                    "total_power_W": 17.26491562063832,
+                    "total_area_cm2": 2.2041740257808056
+                },
+                "128": {
+                    "result": true,
+                    "max_logic_temp_C": 57.870000000000005,
+                    "max_mem_temp_C": 57.22000000000003,
+                    "total_power_W": 24.82613162063832,
+                    "total_area_cm2": 2.2041740257808056
+                },
+                "256": {
+                    "result": true,
+                    "max_logic_temp_C": 66.13,
+                    "max_mem_temp_C": 64.51000000000005,
+                    "total_power_W": 39.94856362063832,
+                    "total_area_cm2": 2.2041740257808056
+                },
+                "512": {
+                    "result": true,
+                    "max_logic_temp_C": 82.48000000000002,
+                    "max_mem_temp_C": 78.99000000000001,
+                    "total_power_W": 70.19342762063833,
+                    "total_area_cm2": 2.2301197163429527
+                },
+                "1024": {
+                    "result": false,
+                    "max_logic_temp_C": 111.04000000000002,
+                    "max_mem_temp_C": 106.60000000000002,
+                    "total_power_W": 130.6831556206383,
+                    "total_area_cm2": 2.533516710519064
+                },
+                "2048": {
+                    "result": false,
+                    "max_logic_temp_C": 160.49,
+                    "max_mem_temp_C": 156.35000000000002,
+                    "total_power_W": 251.6626116206383,
+                    "total_area_cm2": 3.320180713777003
+                },
+                "4096": {
+                    "result": false,
+                    "max_logic_temp_C": 238.18,
+                    "max_mem_temp_C": 235.13,
+                    "total_power_W": 493.6215236206383,
+                    "total_area_cm2": 4.893508720292881
+                }
+            },
+            "256": {
+                "32": {
+                    "result": true,
+                    "max_logic_temp_C": 54.73000000000002,
+                    "max_mem_temp_C": 55.129999999999995,
+                    "total_power_W": 20.269107700368245,
+                    "total_area_cm2": 2.332404773024593
+                },
+                "64": {
+                    "result": true,
+                    "max_logic_temp_C": 56.73000000000002,
+                    "max_mem_temp_C": 56.93000000000001,
+                    "total_power_W": 24.049715700368242,
+                    "total_area_cm2": 2.332404773024593
+                },
+                "128": {
+                    "result": true,
+                    "max_logic_temp_C": 60.74000000000001,
+                    "max_mem_temp_C": 60.52000000000004,
+                    "total_power_W": 31.610931700368244,
+                    "total_area_cm2": 2.332404773024593
+                },
+                "256": {
+                    "result": true,
+                    "max_logic_temp_C": 68.76000000000005,
+                    "max_mem_temp_C": 67.70000000000005,
+                    "total_power_W": 46.73336370036825,
+                    "total_area_cm2": 2.332404773024593
+                },
+                "512": {
+                    "result": true,
+                    "max_logic_temp_C": 84.67000000000002,
+                    "max_mem_temp_C": 81.91000000000003,
+                    "total_power_W": 76.97822770036825,
+                    "total_area_cm2": 2.3583544129354443
+                },
+                "1024": {
+                    "result": false,
+                    "max_logic_temp_C": 113.71000000000004,
+                    "max_mem_temp_C": 109.70000000000005,
+                    "total_power_W": 137.46795570036824,
+                    "total_area_cm2": 2.587617572727884
+                },
+                "2048": {
+                    "result": false,
+                    "max_logic_temp_C": 162.92000000000002,
+                    "max_mem_temp_C": 159.01000000000005,
+                    "total_power_W": 258.44741170036826,
+                    "total_area_cm2": 3.3744013188176685
+                },
+                "4096": {
+                    "result": false,
+                    "max_logic_temp_C": 239.74,
+                    "max_mem_temp_C": 236.83000000000004,
+                    "total_power_W": 500.40632370036826,
+                    "total_area_cm2": 4.947968810997238
+                }
+            },
+            "512": {
+                "32": {
+                    "result": true,
+                    "max_logic_temp_C": 61.360000000000014,
+                    "max_mem_temp_C": 62.35000000000002,
+                    "total_power_W": 36.00397785992546,
+                    "total_area_cm2": 2.864320273909306
+                },
+                "64": {
+                    "result": true,
+                    "max_logic_temp_C": 63.22000000000003,
+                    "max_mem_temp_C": 64.08000000000004,
+                    "total_power_W": 39.784585859925464,
+                    "total_area_cm2": 2.864320273909306
+                },
+                "128": {
+                    "result": true,
+                    "max_logic_temp_C": 66.94,
+                    "max_mem_temp_C": 67.54000000000002,
+                    "total_power_W": 47.345801859925466,
+                    "total_area_cm2": 2.864320273909306
+                },
+                "256": {
+                    "result": true,
+                    "max_logic_temp_C": 74.38,
+                    "max_mem_temp_C": 74.46000000000004,
+                    "total_power_W": 62.46823385992547,
+                    "total_area_cm2": 2.864320273909306
+                },
+                "512": {
+                    "result": true,
+                    "max_logic_temp_C": 89.12,
+                    "max_mem_temp_C": 88.21000000000004,
+                    "total_power_W": 92.71309785992547,
+                    "total_area_cm2": 2.8902762996239617
+                },
+                "1024": {
+                    "result": false,
+                    "max_logic_temp_C": 118.66000000000003,
+                    "max_mem_temp_C": 115.56,
+                    "total_power_W": 153.20282585992544,
+                    "total_area_cm2": 2.916232325338617
+                },
+                "2048": {
+                    "result": false,
+                    "max_logic_temp_C": 167.82000000000005,
+                    "max_mem_temp_C": 164.39000000000004,
+                    "total_power_W": 274.18228185992547,
+                    "total_area_cm2": 3.577532694742066
+                },
+                "4096": {
+                    "result": false,
+                    "max_logic_temp_C": 241.89999999999998,
+                    "max_mem_temp_C": 239.21000000000004,
+                    "total_power_W": 516.1411938599255,
+                    "total_area_cm2": 5.1514874174694105
+                }
+            },
+            "1024": {
+                "32": {
+                    "result": true,
+                    "max_logic_temp_C": 73.96000000000004,
+                    "max_mem_temp_C": 75.49000000000001,
+                    "total_power_W": 72.20790197825197,
+                    "total_area_cm2": 4.3164064063144885
+                },
+                "64": {
+                    "result": true,
+                    "max_logic_temp_C": 75.56,
+                    "max_mem_temp_C": 77.03000000000003,
+                    "total_power_W": 75.98850997825197,
+                    "total_area_cm2": 4.3164064063144885
+                },
+                "128": {
+                    "result": true,
+                    "max_logic_temp_C": 78.77000000000004,
+                    "max_mem_temp_C": 80.10000000000002,
+                    "total_power_W": 83.54972597825197,
+                    "total_area_cm2": 4.3164064063144885
+                },
+                "256": {
+                    "result": true,
+                    "max_logic_temp_C": 85.18,
+                    "max_mem_temp_C": 86.24000000000001,
+                    "total_power_W": 98.67215797825197,
+                    "total_area_cm2": 4.3164064063144885
+                },
+                "512": {
+                    "result": false,
+                    "max_logic_temp_C": 97.86000000000001,
+                    "max_mem_temp_C": 98.40000000000003,
+                    "total_power_W": 128.91702197825197,
+                    "total_area_cm2": 4.342374752411569
+                },
+                "1024": {
+                    "result": false,
+                    "max_logic_temp_C": 123.44,
+                    "max_mem_temp_C": 122.91000000000003,
+                    "total_power_W": 189.40674997825198,
+                    "total_area_cm2": 4.342374752411569
+                },
+                "2048": {
+                    "result": false,
+                    "max_logic_temp_C": 173.54000000000002,
+                    "max_mem_temp_C": 170.98000000000002,
+                    "total_power_W": 310.38620597825195,
+                    "total_area_cm2": 4.420279790702814
+                },
+                "4096": {
+                    "result": false,
+                    "max_logic_temp_C": 240.48000000000002,
+                    "max_mem_temp_C": 238.21000000000004,
+                    "total_power_W": 552.345117978252,
+                    "total_area_cm2": 5.8948533748567655
+                }
+            }
+        },
+        "14": {
+            "128": {
+                "32": {
+                    "result": true,
+                    "max_logic_temp_C": 52.650000000000034,
+                    "max_mem_temp_C": 52.620000000000005,
+                    "total_power_W": 15.266067620638319,
+                    "total_area_cm2": 2.2040649929830813
+                },
+                "64": {
+                    "result": true,
+                    "max_logic_temp_C": 55.69,
+                    "max_mem_temp_C": 55.30000000000001,
+                    "total_power_W": 20.828435620638324,
+                    "total_area_cm2": 2.2040649929830813
+                },
+                "128": {
+                    "result": true,
+                    "max_logic_temp_C": 61.77000000000004,
+                    "max_mem_temp_C": 60.660000000000025,
+                    "total_power_W": 31.953171620638322,
+                    "total_area_cm2": 2.2040649929830813
+                },
+                "256": {
+                    "result": true,
+                    "max_logic_temp_C": 73.92000000000002,
+                    "max_mem_temp_C": 71.39000000000004,
+                    "total_power_W": 54.20264362063832,
+                    "total_area_cm2": 2.2040649929830813
+                },
+                "512": {
+                    "result": true,
+                    "max_logic_temp_C": 95.23000000000002,
+                    "max_mem_temp_C": 91.82000000000005,
+                    "total_power_W": 98.70158762063834,
+                    "total_area_cm2": 2.4526396974758105
+                },
+                "1024": {
+                    "result": false,
+                    "max_logic_temp_C": 132.63,
+                    "max_mem_temp_C": 129.17000000000002,
+                    "total_power_W": 187.6994756206383,
+                    "total_area_cm2": 3.1545195341969485
+                },
+                "2048": {
+                    "result": false,
+                    "max_logic_temp_C": 193.16000000000003,
+                    "max_mem_temp_C": 190.33000000000004,
+                    "total_power_W": 365.6952516206383,
+                    "total_area_cm2": 4.558279207639224
+                },
+                "4096": {
+                    "result": false,
+                    "max_logic_temp_C": null,
+                    "max_mem_temp_C": null,
+                    "total_power_W": null,
+                    "total_area_cm2": null
+                }
+            },
+            "256": {
+                "32": {
+                    "result": true,
+                    "max_logic_temp_C": 55.670000000000016,
+                    "max_mem_temp_C": 55.98000000000002,
+                    "total_power_W": 22.050867700368244,
+                    "total_area_cm2": 2.332290432166997
+                },
+                "64": {
+                    "result": true,
+                    "max_logic_temp_C": 58.620000000000005,
+                    "max_mem_temp_C": 58.620000000000005,
+                    "total_power_W": 27.613235700368246,
+                    "total_area_cm2": 2.332290432166997
+                },
+                "128": {
+                    "result": true,
+                    "max_logic_temp_C": 64.52000000000004,
+                    "max_mem_temp_C": 63.900000000000034,
+                    "total_power_W": 38.73797170036825,
+                    "total_area_cm2": 2.332290432166997
+                },
+                "256": {
+                    "result": true,
+                    "max_logic_temp_C": 76.31,
+                    "max_mem_temp_C": 74.47000000000003,
+                    "total_power_W": 60.98744370036825,
+                    "total_area_cm2": 2.332290432166997
+                },
+                "512": {
+                    "result": true,
+                    "max_logic_temp_C": 98.16000000000003,
+                    "max_mem_temp_C": 94.99000000000001,
+                    "total_power_W": 105.48638770036824,
+                    "total_area_cm2": 2.5086109412183446
+                },
+                "1024": {
+                    "result": false,
+                    "max_logic_temp_C": 135.26000000000005,
+                    "max_mem_temp_C": 131.94,
+                    "total_power_W": 194.48427570036824,
+                    "total_area_cm2": 3.210597926807362
+                },
+                "2048": {
+                    "result": false,
+                    "max_logic_temp_C": 195.03000000000003,
+                    "max_mem_temp_C": 192.45000000000005,
+                    "total_power_W": 372.4800517003683,
+                    "total_area_cm2": 4.614571897985398
+                },
+                "4096": {
+                    "result": false,
+                    "max_logic_temp_C": null,
+                    "max_mem_temp_C": null,
+                    "total_power_W": null,
+                    "total_area_cm2": null
+                }
+            },
+            "512": {
+                "32": {
+                    "result": true,
+                    "max_logic_temp_C": 62.24000000000001,
+                    "max_mem_temp_C": 63.170000000000016,
+                    "total_power_W": 37.78573785992547,
+                    "total_area_cm2": 2.8641816884986464
+                },
+                "64": {
+                    "result": true,
+                    "max_logic_temp_C": 64.97000000000003,
+                    "max_mem_temp_C": 65.71000000000004,
+                    "total_power_W": 43.34810585992547,
+                    "total_area_cm2": 2.8641816884986464
+                },
+                "128": {
+                    "result": true,
+                    "max_logic_temp_C": 70.44,
+                    "max_mem_temp_C": 70.80000000000001,
+                    "total_power_W": 54.47284185992547,
+                    "total_area_cm2": 2.8641816884986464
+                },
+                "256": {
+                    "result": true,
+                    "max_logic_temp_C": 81.39000000000004,
+                    "max_mem_temp_C": 80.98000000000002,
+                    "total_power_W": 76.72231385992548,
+                    "total_area_cm2": 2.8641816884986464
+                },
+                "512": {
+                    "result": false,
+                    "max_logic_temp_C": 103.10000000000002,
+                    "max_mem_temp_C": 101.21000000000004,
+                    "total_power_W": 121.22125785992547,
+                    "total_area_cm2": 2.890136458373822
+                },
+                "1024": {
+                    "result": false,
+                    "max_logic_temp_C": 140.62,
+                    "max_mem_temp_C": 137.81,
+                    "total_power_W": 210.21914585992548,
+                    "total_area_cm2": 3.4181307839960073
+                },
+                "2048": {
+                    "result": false,
+                    "max_logic_temp_C": 198.24,
+                    "max_mem_temp_C": 196.0,
+                    "total_power_W": 388.2149218599255,
+                    "total_area_cm2": 4.8224511493298925
+                },
+                "4096": {
+                    "result": false,
+                    "max_logic_temp_C": null,
+                    "max_mem_temp_C": null,
+                    "total_power_W": null,
+                    "total_area_cm2": null
+                }
+            },
+            "1024": {
+                "32": {
+                    "result": true,
+                    "max_logic_temp_C": 74.71000000000004,
+                    "max_mem_temp_C": 76.22000000000003,
+                    "total_power_W": 73.98966197825197,
+                    "total_area_cm2": 4.316113691003025
+                },
+                "64": {
+                    "result": true,
+                    "max_logic_temp_C": 77.07000000000005,
+                    "max_mem_temp_C": 78.48000000000002,
+                    "total_power_W": 79.55202997825197,
+                    "total_area_cm2": 4.316113691003025
+                },
+                "128": {
+                    "result": true,
+                    "max_logic_temp_C": 81.79000000000002,
+                    "max_mem_temp_C": 83.0,
+                    "total_power_W": 90.67676597825198,
+                    "total_area_cm2": 4.316113691003025
+                },
+                "256": {
+                    "result": true,
+                    "max_logic_temp_C": 91.23000000000002,
+                    "max_mem_temp_C": 92.03000000000003,
+                    "total_power_W": 112.92623797825198,
+                    "total_area_cm2": 4.316113691003025
+                },
+                "512": {
+                    "result": false,
+                    "max_logic_temp_C": 109.92000000000002,
+                    "max_mem_temp_C": 109.95000000000005,
+                    "total_power_W": 157.42518197825197,
+                    "total_area_cm2": 4.342080276067478
+                },
+                "1024": {
+                    "result": false,
+                    "max_logic_temp_C": 146.96000000000004,
+                    "max_mem_temp_C": 145.52000000000004,
+                    "total_power_W": 246.42306997825196,
+                    "total_area_cm2": 4.394013446196386
+                },
+                "2048": {
+                    "result": false,
+                    "max_logic_temp_C": 200.28000000000003,
+                    "max_mem_temp_C": 198.66000000000003,
+                    "total_power_W": 424.41884597825197,
+                    "total_area_cm2": 5.574760242077951
+                },
+                "4096": {
+                    "result": false,
+                    "max_logic_temp_C": null,
+                    "max_mem_temp_C": null,
+                    "total_power_W": null,
+                    "total_area_cm2": null
+                }
+            }
+        }
+    },
+    "PimletB": {
+        "7": {
+            "128": {
+                "32": {
+                    "result": true,
+                    "max_logic_temp_C": 47.85000000000002,
+                    "max_mem_temp_C": 48.10000000000002,
+                    "total_power_W": 5.892011116779637,
+                    "total_area_cm2": 1.4568869446584778
+                },
+                "64": {
+                    "result": true,
+                    "max_logic_temp_C": 48.59000000000003,
+                    "max_mem_temp_C": 48.700000000000045,
+                    "total_power_W": 7.129003116779637,
+                    "total_area_cm2": 1.4571105092520822
+                },
+                "128": {
+                    "result": true,
+                    "max_logic_temp_C": 50.07000000000005,
+                    "max_mem_temp_C": 49.900000000000034,
+                    "total_power_W": 9.602987116779637,
+                    "total_area_cm2": 1.4575879031165007
+                },
+                "256": {
+                    "result": true,
+                    "max_logic_temp_C": 53.03000000000003,
+                    "max_mem_temp_C": 52.29000000000002,
+                    "total_power_W": 14.550955116779635,
+                    "total_area_cm2": 1.4582827188212735
+                },
+                "512": {
+                    "result": true,
+                    "max_logic_temp_C": 58.94,
+                    "max_mem_temp_C": 57.09000000000003,
+                    "total_power_W": 24.446891116779636,
+                    "total_area_cm2": 1.4591171626712933
+                },
+                "1024": {
+                    "result": true,
+                    "max_logic_temp_C": 70.62,
+                    "max_mem_temp_C": 66.66000000000003,
+                    "total_power_W": 44.23876311677964,
+                    "total_area_cm2": 1.4729196355021659
+                },
+                "2048": {
+                    "result": true,
+                    "max_logic_temp_C": 92.21000000000004,
+                    "max_mem_temp_C": 85.58000000000004,
+                    "total_power_W": 83.82250711677963,
+                    "total_area_cm2": 1.5771093682428443
+                },
+                "4096": {
+                    "result": false,
+                    "max_logic_temp_C": 128.49,
+                    "max_mem_temp_C": 122.09000000000003,
+                    "total_power_W": 162.9899951167796,
+                    "total_area_cm2": 2.0259344322885586
+                }
+            },
+            "256": {
+                "32": {
+                    "result": true,
+                    "max_logic_temp_C": 49.33000000000004,
+                    "max_mem_temp_C": 49.879999999999995,
+                    "total_power_W": 9.228250892754074,
+                    "total_area_cm2": 1.500308571517116
+                },
+                "64": {
+                    "result": true,
+                    "max_logic_temp_C": 50.07000000000005,
+                    "max_mem_temp_C": 50.48000000000002,
+                    "total_power_W": 10.465242892754073,
+                    "total_area_cm2": 1.5006683959829652
+                },
+                "128": {
+                    "result": true,
+                    "max_logic_temp_C": 51.54000000000002,
+                    "max_mem_temp_C": 51.670000000000016,
+                    "total_power_W": 12.939226892754073,
+                    "total_area_cm2": 1.501162874825816
+                },
+                "256": {
+                    "result": true,
+                    "max_logic_temp_C": 54.49000000000001,
+                    "max_mem_temp_C": 54.06,
+                    "total_power_W": 17.887194892754074,
+                    "total_area_cm2": 1.50188478531903
+                },
+                "512": {
+                    "result": true,
+                    "max_logic_temp_C": 60.379999999999995,
+                    "max_mem_temp_C": 58.84000000000003,
+                    "total_power_W": 27.78313089275407,
+                    "total_area_cm2": 1.5027552792674992
+                },
+                "1024": {
+                    "result": true,
+                    "max_logic_temp_C": 72.02000000000004,
+                    "max_mem_temp_C": 68.38,
+                    "total_power_W": 47.57500289275407,
+                    "total_area_cm2": 1.5165964332322865
+                },
+                "2048": {
+                    "result": true,
+                    "max_logic_temp_C": 93.57000000000005,
+                    "max_mem_temp_C": 87.29000000000002,
+                    "total_power_W": 87.15874689275407,
+                    "total_area_cm2": 1.621962072112967
+                },
+                "4096": {
+                    "result": false,
+                    "max_logic_temp_C": 129.57000000000005,
+                    "max_mem_temp_C": 123.60000000000002,
+                    "total_power_W": 166.32623489275406,
+                    "total_area_cm2": 2.070817263308032
+                }
+            },
+            "512": {
+                "32": {
+                    "result": true,
+                    "max_logic_temp_C": 52.74000000000001,
+                    "max_mem_temp_C": 53.860000000000014,
+                    "total_power_W": 16.858713116601773,
+                    "total_area_cm2": 1.5894965423328022
+                },
+                "64": {
+                    "result": true,
+                    "max_logic_temp_C": 53.47000000000003,
+                    "max_mem_temp_C": 54.450000000000045,
+                    "total_power_W": 18.09570511660177,
+                    "total_area_cm2": 1.5898780744330365
+                },
+                "128": {
+                    "result": true,
+                    "max_logic_temp_C": 54.93000000000001,
+                    "max_mem_temp_C": 55.64000000000004,
+                    "total_power_W": 20.569689116601772,
+                    "total_area_cm2": 1.590407675712428
+                },
+                "256": {
+                    "result": true,
+                    "max_logic_temp_C": 57.870000000000005,
+                    "max_mem_temp_C": 58.02000000000004,
+                    "total_power_W": 25.51765711660177,
+                    "total_area_cm2": 1.5911859849983123
+                },
+                "512": {
+                    "result": true,
+                    "max_logic_temp_C": 63.73000000000002,
+                    "max_mem_temp_C": 62.79000000000002,
+                    "total_power_W": 35.413593116601774,
+                    "total_area_cm2": 1.5921326635900572
+                },
+                "1024": {
+                    "result": true,
+                    "max_logic_temp_C": 75.33000000000004,
+                    "max_mem_temp_C": 72.29000000000002,
+                    "total_power_W": 55.20546511660177,
+                    "total_area_cm2": 1.606056856748415
+                },
+                "2048": {
+                    "result": true,
+                    "max_logic_temp_C": 96.63,
+                    "max_mem_temp_C": 91.08000000000004,
+                    "total_power_W": 94.78920911660177,
+                    "total_area_cm2": 1.7139845714760948
+                },
+                "4096": {
+                    "result": false,
+                    "max_logic_temp_C": 132.61,
+                    "max_mem_temp_C": 127.18,
+                    "total_power_W": 173.95669711660176,
+                    "total_area_cm2": 2.162975041313594
+                }
+            },
+            "1024": {
+                "32": {
+                    "result": true,
+                    "max_logic_temp_C": 60.120000000000005,
+                    "max_mem_temp_C": 62.43000000000001,
+                    "total_power_W": 34.249502194920616,
+                    "total_area_cm2": 2.0669361361215106
+                },
+                "64": {
+                    "result": true,
+                    "max_logic_temp_C": 60.78000000000003,
+                    "max_mem_temp_C": 63.01000000000005,
+                    "total_power_W": 35.48649419492062,
+                    "total_area_cm2": 2.067431244975186
+                },
+                "128": {
+                    "result": true,
+                    "max_logic_temp_C": 62.10000000000002,
+                    "max_mem_temp_C": 64.17000000000002,
+                    "total_power_W": 37.96047819492061,
+                    "total_area_cm2": 2.068131134477023
+                },
+                "256": {
+                    "result": true,
+                    "max_logic_temp_C": 64.74000000000001,
+                    "max_mem_temp_C": 66.5,
+                    "total_power_W": 42.908446194920614,
+                    "total_area_cm2": 2.0691728229773623
+                },
+                "512": {
+                    "result": true,
+                    "max_logic_temp_C": 70.03000000000003,
+                    "max_mem_temp_C": 71.16000000000003,
+                    "total_power_W": 52.80438219492061,
+                    "total_area_cm2": 2.0704613732137744
+                },
+                "1024": {
+                    "result": true,
+                    "max_logic_temp_C": 80.44,
+                    "max_mem_temp_C": 80.43,
+                    "total_power_W": 72.59625419492062,
+                    "total_area_cm2": 2.084742287584121
+                },
+                "2048": {
+                    "result": false,
+                    "max_logic_temp_C": 101.17000000000002,
+                    "max_mem_temp_C": 98.91000000000003,
+                    "total_power_W": 112.1799981949206,
+                    "total_area_cm2": 2.1117498055315274
+                },
+                "4096": {
+                    "result": false,
+                    "max_logic_temp_C": 139.24,
+                    "max_mem_temp_C": 134.88,
+                    "total_power_W": 191.3474861949206,
+                    "total_area_cm2": 2.3502951746931613
+                }
+            }
+        },
+        "10": {
+            "128": {
+                "32": {
+                    "result": true,
+                    "max_logic_temp_C": 48.24000000000001,
+                    "max_mem_temp_C": 48.420000000000016,
+                    "total_power_W": 6.545323116779636,
+                    "total_area_cm2": 1.4564713568909482
+                },
+                "64": {
+                    "result": true,
+                    "max_logic_temp_C": 49.370000000000005,
+                    "max_mem_temp_C": 49.33000000000004,
+                    "total_power_W": 8.435627116779637,
+                    "total_area_cm2": 1.4566800145185215
+                },
+                "128": {
+                    "result": true,
+                    "max_logic_temp_C": 51.629999999999995,
+                    "max_mem_temp_C": 51.170000000000016,
+                    "total_power_W": 12.216235116779636,
+                    "total_area_cm2": 1.4570204531519688
+                },
+                "256": {
+                    "result": true,
+                    "max_logic_temp_C": 56.150000000000034,
+                    "max_mem_temp_C": 54.83000000000004,
+                    "total_power_W": 19.777451116779638,
+                    "total_area_cm2": 1.4574480762369526
+                },
+                "512": {
+                    "result": true,
+                    "max_logic_temp_C": 65.08000000000004,
+                    "max_mem_temp_C": 62.150000000000034,
+                    "total_power_W": 34.899883116779634,
+                    "total_area_cm2": 1.4709640415478298
+                },
+                "1024": {
+                    "result": true,
+                    "max_logic_temp_C": 81.66000000000003,
+                    "max_mem_temp_C": 76.62,
+                    "total_power_W": 65.14474711677964,
+                    "total_area_cm2": 1.5705601044810276
+                },
+                "2048": {
+                    "result": false,
+                    "max_logic_temp_C": 109.85000000000002,
+                    "max_mem_temp_C": 104.69,
+                    "total_power_W": 125.63447511677964,
+                    "total_area_cm2": 1.9649060766688875
+                },
+                "4096": {
+                    "result": false,
+                    "max_logic_temp_C": 160.46000000000004,
+                    "max_mem_temp_C": 157.01000000000005,
+                    "total_power_W": 246.6139311167796,
+                    "total_area_cm2": 2.753241311404694
+                }
+            },
+            "256": {
+                "32": {
+                    "result": true,
+                    "max_logic_temp_C": 49.72000000000003,
+                    "max_mem_temp_C": 50.200000000000045,
+                    "total_power_W": 9.881562892754074,
+                    "total_area_cm2": 1.5000178792670424
+                },
+                "64": {
+                    "result": true,
+                    "max_logic_temp_C": 50.85000000000002,
+                    "max_mem_temp_C": 51.110000000000014,
+                    "total_power_W": 11.771866892754073,
+                    "total_area_cm2": 1.500234889914799
+                },
+                "128": {
+                    "result": true,
+                    "max_logic_temp_C": 53.10000000000002,
+                    "max_mem_temp_C": 52.94,
+                    "total_power_W": 15.552474892754073,
+                    "total_area_cm2": 1.500523778652083
+                },
+                "256": {
+                    "result": true,
+                    "max_logic_temp_C": 57.610000000000014,
+                    "max_mem_temp_C": 56.59000000000003,
+                    "total_power_W": 23.113690892754075,
+                    "total_area_cm2": 1.501037957759043
+                },
+                "512": {
+                    "result": true,
+                    "max_logic_temp_C": 66.51000000000005,
+                    "max_mem_temp_C": 63.879999999999995,
+                    "total_power_W": 38.236122892754075,
+                    "total_area_cm2": 1.5145427379893515
+                },
+                "1024": {
+                    "result": true,
+                    "max_logic_temp_C": 83.01000000000005,
+                    "max_mem_temp_C": 78.34000000000003,
+                    "total_power_W": 68.48098689275407,
+                    "total_area_cm2": 1.6158908434573487
+                },
+                "2048": {
+                    "result": false,
+                    "max_logic_temp_C": 111.22000000000003,
+                    "max_mem_temp_C": 106.37,
+                    "total_power_W": 128.97071489275407,
+                    "total_area_cm2": 2.010262125676563
+                },
+                "4096": {
+                    "result": false,
+                    "max_logic_temp_C": 161.57000000000005,
+                    "max_mem_temp_C": 158.26000000000005,
+                    "total_power_W": 249.95017089275407,
+                    "total_area_cm2": 2.7986806589359183
+                }
+            },
+            "512": {
+                "32": {
+                    "result": true,
+                    "max_logic_temp_C": 53.120000000000005,
+                    "max_mem_temp_C": 54.170000000000016,
+                    "total_power_W": 17.512025116601773,
+                    "total_area_cm2": 1.5892044466534587
+                },
+                "64": {
+                    "result": true,
+                    "max_logic_temp_C": 54.24000000000001,
+                    "max_mem_temp_C": 55.08000000000004,
+                    "total_power_W": 19.402329116601774,
+                    "total_area_cm2": 1.5893611508878722
+                },
+                "128": {
+                    "result": true,
+                    "max_logic_temp_C": 56.49000000000001,
+                    "max_mem_temp_C": 56.900000000000034,
+                    "total_power_W": 23.18293711660177,
+                    "total_area_cm2": 1.5897553551522323
+                },
+                "256": {
+                    "result": true,
+                    "max_logic_temp_C": 60.97000000000003,
+                    "max_mem_temp_C": 60.55000000000001,
+                    "total_power_W": 30.744153116601773,
+                    "total_area_cm2": 1.590260822484418
+                },
+                "512": {
+                    "result": true,
+                    "max_logic_temp_C": 69.84000000000003,
+                    "max_mem_temp_C": 67.81,
+                    "total_power_W": 45.86658511660177,
+                    "total_area_cm2": 1.6038778522573374
+                },
+                "1024": {
+                    "result": true,
+                    "max_logic_temp_C": 86.14000000000004,
+                    "max_mem_temp_C": 82.17000000000002,
+                    "total_power_W": 76.11144911660178,
+                    "total_area_cm2": 1.7090529001897343
+                },
+                "2048": {
+                    "result": false,
+                    "max_logic_temp_C": 114.12,
+                    "max_mem_temp_C": 109.88,
+                    "total_power_W": 136.60117711660178,
+                    "total_area_cm2": 2.1035213628980873
+                },
+                "4096": {
+                    "result": false,
+                    "max_logic_temp_C": 164.12,
+                    "max_mem_temp_C": 161.29000000000002,
+                    "total_power_W": 257.5806331166018,
+                    "total_area_cm2": 2.892083250019103
+                }
+            },
+            "1024": {
+                "32": {
+                    "result": true,
+                    "max_logic_temp_C": 60.47000000000003,
+                    "max_mem_temp_C": 62.74000000000001,
+                    "total_power_W": 34.902814194920616,
+                    "total_area_cm2": 2.066592949899071
+                },
+                "64": {
+                    "result": true,
+                    "max_logic_temp_C": 61.48000000000002,
+                    "max_mem_temp_C": 63.629999999999995,
+                    "total_power_W": 36.793118194920616,
+                    "total_area_cm2": 2.0668106484485227
+                },
+                "128": {
+                    "result": true,
+                    "max_logic_temp_C": 63.5,
+                    "max_mem_temp_C": 65.41000000000003,
+                    "total_power_W": 40.57372619492062,
+                    "total_area_cm2": 2.0673421393385167
+                },
+                "256": {
+                    "result": true,
+                    "max_logic_temp_C": 67.54000000000002,
+                    "max_mem_temp_C": 68.97000000000003,
+                    "total_power_W": 48.13494219492061,
+                    "total_area_cm2": 2.0680385553741263
+                },
+                "512": {
+                    "result": true,
+                    "max_logic_temp_C": 75.5,
+                    "max_mem_temp_C": 76.06,
+                    "total_power_W": 63.257374194920615,
+                    "total_area_cm2": 2.0819043729144204
+                },
+                "1024": {
+                    "result": true,
+                    "max_logic_temp_C": 91.44,
+                    "max_mem_temp_C": 90.22000000000003,
+                    "total_power_W": 93.50223819492061,
+                    "total_area_cm2": 2.0956985991250194
+                },
+                "2048": {
+                    "result": false,
+                    "max_logic_temp_C": 121.08000000000004,
+                    "max_mem_temp_C": 117.95000000000005,
+                    "total_power_W": 153.99196619492062,
+                    "total_area_cm2": 2.293121763251345
+                },
+                "4096": {
+                    "result": false,
+                    "max_logic_temp_C": 169.93,
+                    "max_mem_temp_C": 167.93,
+                    "total_power_W": 274.9714221949206,
+                    "total_area_cm2": 3.0819316856424663
+                }
+            }
+        },
+        "14": {
+            "128": {
+                "32": {
+                    "result": true,
+                    "max_logic_temp_C": 48.78000000000003,
+                    "max_mem_temp_C": 48.85000000000002,
+                    "total_power_W": 7.4362031167796365,
+                    "total_area_cm2": 1.4562611379109027
+                },
+                "64": {
+                    "result": true,
+                    "max_logic_temp_C": 50.44,
+                    "max_mem_temp_C": 50.200000000000045,
+                    "total_power_W": 10.217387116779637,
+                    "total_area_cm2": 1.4563488038792223
+                },
+                "128": {
+                    "result": true,
+                    "max_logic_temp_C": 53.77000000000004,
+                    "max_mem_temp_C": 52.89000000000004,
+                    "total_power_W": 15.779755116779636,
+                    "total_area_cm2": 1.456487527906465
+                },
+                "256": {
+                    "result": true,
+                    "max_logic_temp_C": 60.420000000000016,
+                    "max_mem_temp_C": 58.29000000000002,
+                    "total_power_W": 26.90449111677964,
+                    "total_area_cm2": 1.4566431203155872
+                },
+                "512": {
+                    "result": true,
+                    "max_logic_temp_C": 72.23000000000002,
+                    "max_mem_temp_C": 68.90000000000003,
+                    "total_power_W": 49.153963116779636,
+                    "total_area_cm2": 1.6009936785530638
+                },
+                "1024": {
+                    "result": true,
+                    "max_logic_temp_C": 93.42000000000002,
+                    "max_mem_temp_C": 89.65000000000003,
+                    "total_power_W": 93.65290711677964,
+                    "total_area_cm2": 1.95225112488542
+                },
+                "2048": {
+                    "result": false,
+                    "max_logic_temp_C": 131.38,
+                    "max_mem_temp_C": 128.44,
+                    "total_power_W": 182.65079511677962,
+                    "total_area_cm2": 2.6546205437109305
+                },
+                "4096": {
+                    "result": false,
+                    "max_logic_temp_C": 193.93,
+                    "max_mem_temp_C": 193.53000000000003,
+                    "total_power_W": 360.6465711167796,
+                    "total_area_cm2": 4.059248491642078
+                }
+            },
+            "256": {
+                "32": {
+                    "result": true,
+                    "max_logic_temp_C": 50.25,
+                    "max_mem_temp_C": 50.629999999999995,
+                    "total_power_W": 10.772442892754073,
+                    "total_area_cm2": 1.499806169482739
+                },
+                "64": {
+                    "result": true,
+                    "max_logic_temp_C": 51.910000000000025,
+                    "max_mem_temp_C": 51.97000000000003,
+                    "total_power_W": 13.553626892754075,
+                    "total_area_cm2": 1.499900228577813
+                },
+                "128": {
+                    "result": true,
+                    "max_logic_temp_C": 55.23000000000002,
+                    "max_mem_temp_C": 54.660000000000025,
+                    "total_power_W": 19.115994892754074,
+                    "total_area_cm2": 1.5000086475880183
+                },
+                "256": {
+                    "result": true,
+                    "max_logic_temp_C": 61.860000000000014,
+                    "max_mem_temp_C": 60.04000000000002,
+                    "total_power_W": 30.240730892754073,
+                    "total_area_cm2": 1.5001870771537211
+                },
+                "512": {
+                    "result": true,
+                    "max_logic_temp_C": 73.61000000000001,
+                    "max_mem_temp_C": 70.62,
+                    "total_power_W": 52.49020289275408,
+                    "total_area_cm2": 1.6471276263521084
+                },
+                "1024": {
+                    "result": true,
+                    "max_logic_temp_C": 94.74000000000001,
+                    "max_mem_temp_C": 91.28000000000003,
+                    "total_power_W": 96.98914689275408,
+                    "total_area_cm2": 1.9984205960752055
+                },
+                "2048": {
+                    "result": false,
+                    "max_logic_temp_C": 132.62,
+                    "max_mem_temp_C": 129.98000000000002,
+                    "total_power_W": 185.98703489275408,
+                    "total_area_cm2": 2.7008459397097937
+                },
+                "4096": {
+                    "result": false,
+                    "max_logic_temp_C": 194.68,
+                    "max_mem_temp_C": 194.36,
+                    "total_power_W": 363.98281089275406,
+                    "total_area_cm2": 4.105562073215235
+                }
+            },
+            "512": {
+                "32": {
+                    "result": true,
+                    "max_logic_temp_C": 53.650000000000034,
+                    "max_mem_temp_C": 54.60000000000002,
+                    "total_power_W": 18.402905116601772,
+                    "total_area_cm2": 1.58898909140013
+                },
+                "64": {
+                    "result": true,
+                    "max_logic_temp_C": 55.30000000000001,
+                    "max_mem_temp_C": 55.94,
+                    "total_power_W": 21.184089116601772,
+                    "total_area_cm2": 1.589048134392659
+                },
+                "128": {
+                    "result": true,
+                    "max_logic_temp_C": 58.60000000000002,
+                    "max_mem_temp_C": 58.620000000000005,
+                    "total_power_W": 26.746457116601775,
+                    "total_area_cm2": 1.5892269550806595
+                },
+                "256": {
+                    "result": true,
+                    "max_logic_temp_C": 65.20000000000005,
+                    "max_mem_temp_C": 63.98000000000002,
+                    "total_power_W": 37.87119311660177,
+                    "total_area_cm2": 1.5894369750248931
+                },
+                "512": {
+                    "result": true,
+                    "max_logic_temp_C": 76.84000000000003,
+                    "max_mem_temp_C": 74.49000000000001,
+                    "total_power_W": 60.12066511660178,
+                    "total_area_cm2": 1.7421697494155644
+                },
+                "1024": {
+                    "result": true,
+                    "max_logic_temp_C": 97.83000000000004,
+                    "max_mem_temp_C": 94.95000000000005,
+                    "total_power_W": 104.61960911660178,
+                    "total_area_cm2": 2.093542377056867
+                },
+                "2048": {
+                    "result": false,
+                    "max_logic_temp_C": 135.26000000000005,
+                    "max_mem_temp_C": 133.11,
+                    "total_power_W": 193.61749711660178,
+                    "total_area_cm2": 2.796077684191187
+                },
+                "4096": {
+                    "result": false,
+                    "max_logic_temp_C": 196.44,
+                    "max_mem_temp_C": 196.49,
+                    "total_power_W": 371.6132731166018,
+                    "total_area_cm2": 4.201029864456913
+                }
+            },
+            "1024": {
+                "32": {
+                    "result": true,
+                    "max_logic_temp_C": 60.950000000000045,
+                    "max_mem_temp_C": 63.160000000000025,
+                    "total_power_W": 35.79369419492062,
+                    "total_area_cm2": 2.066333484099286
+                },
+                "64": {
+                    "result": true,
+                    "max_logic_temp_C": 62.44,
+                    "max_mem_temp_C": 64.47000000000003,
+                    "total_power_W": 38.574878194920615,
+                    "total_area_cm2": 2.0664321215166868
+                },
+                "128": {
+                    "result": true,
+                    "max_logic_temp_C": 65.41000000000003,
+                    "max_mem_temp_C": 67.09000000000003,
+                    "total_power_W": 44.137246194920614,
+                    "total_area_cm2": 2.0666968387466533
+                },
+                "256": {
+                    "result": true,
+                    "max_logic_temp_C": 71.36000000000001,
+                    "max_mem_temp_C": 72.33000000000004,
+                    "total_power_W": 55.26198219492062,
+                    "total_area_cm2": 2.0670201249362328
+                },
+                "512": {
+                    "result": true,
+                    "max_logic_temp_C": 83.08000000000004,
+                    "max_mem_temp_C": 82.77000000000004,
+                    "total_power_W": 77.51145419492062,
+                    "total_area_cm2": 2.08039287745508
+                },
+                "1024": {
+                    "result": false,
+                    "max_logic_temp_C": 104.79000000000002,
+                    "max_mem_temp_C": 103.10000000000002,
+                    "total_power_W": 122.01039819492061,
+                    "total_area_cm2": 2.2870026429999415
+                },
+                "2048": {
+                    "result": false,
+                    "max_logic_temp_C": 141.45000000000005,
+                    "max_mem_temp_C": 140.23000000000002,
+                    "total_power_W": 211.00828619492063,
+                    "total_area_cm2": 2.9897526037282325
+                },
+                "4096": {
+                    "result": false,
+                    "max_logic_temp_C": 200.59000000000003,
+                    "max_mem_temp_C": 201.28000000000003,
+                    "total_power_W": 389.0040621949206,
+                    "total_area_cm2": 4.395072562796014
+                }
+            }
+        }
+    }
+}

@@ -1,0 +1,19 @@
+label: "#PIMLETs"
+reference: pimlets-4
+palette: ["#4ADE80", "#22C55E", "#16A34A", "#15803D", "#14532D"]
+designs:
+  - id: pimlets-1
+    value: 1
+    topology: {num_pimlets_per_channel: 1}
+  - id: pimlets-2
+    value: 2
+    topology: {num_pimlets_per_channel: 2}
+  - id: pimlets-4
+    value: 4
+    topology: {num_pimlets_per_channel: 4}
+  - id: pimlets-6
+    value: 6
+    topology: {num_pimlets_per_channel: 6}
+  - id: pimlets-8
+    value: 8
+    topology: {num_pimlets_per_channel: 8}

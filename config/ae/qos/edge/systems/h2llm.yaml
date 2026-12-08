@@ -1,0 +1,28 @@
+hardware:
+  a6000_lpddr:
+    kind: xpu
+    profile: ../../../../hardware/a6000_lpddr
+    num-device: 1
+  h2llm:
+    kind: h2llm
+    profile: ../../../../hardware/h2llm/param.yaml
+    num-device: 1
+
+mapping:
+  prefill:
+    gemm: [a6000_lpddr]
+    attention: [a6000_lpddr]
+  decode:
+    gemm: [a6000_lpddr, h2llm]
+    attention: [a6000_lpddr, h2llm]
+
+workload:
+  decode:
+    softmax: exclude
+
+scheduling:
+  prefill-decode-scheduling: sequential
+  channel-parallelism:
+    pipeline_parallelism: 1
+  device-parallelism:
+    tensor_parallelism: 1

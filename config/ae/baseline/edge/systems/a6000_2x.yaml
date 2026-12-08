@@ -1,0 +1,24 @@
+hardware:
+  a6000_2x:
+    kind: xpu
+    profile: ../../../../hardware/a6000_2x
+    num-device: 1  # One aggregate xPU profile representing two A6000s.
+
+mapping:
+  prefill:
+    gemm: [a6000_2x]
+    attention: [a6000_2x]
+  decode:
+    gemm: [a6000_2x]
+    attention: [a6000_2x]
+
+workload:
+  decode:
+    softmax: exclude
+
+scheduling:
+  prefill-decode-scheduling: sequential
+  channel-parallelism:
+    pipeline_parallelism: 1
+  device-parallelism:
+    tensor_parallelism: 1

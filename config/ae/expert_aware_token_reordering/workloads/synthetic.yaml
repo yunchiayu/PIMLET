@@ -1,0 +1,18 @@
+models:
+  qwen-3-30b-a3b-instruct-2507: ../../../model/qwen-3-30b-a3b-instruct-2507/qwen-3-30b-a3b-instruct-2507.json
+  gemma-4-26b-a4b-it: ../../../model/gemma-4-26b-a4b-it/gemma-4-26b-a4b-it.json
+batch_sizes: [4, 16, 64]
+workloads:
+  SILO: {input_seq_len: 512, max_gen_len: 2048}
+  LISO: {input_seq_len: 2048, max_gen_len: 512}
+  LILO: {input_seq_len: 2048, max_gen_len: 2048}
+decode:
+  sequential:
+    verification_length: 1
+  speculative:
+    verification_lengths: [2, 3, 4, 5, 6]
+    acceptance_source: HE
+    acceptance_tables:
+      qwen-3-30b-a3b-instruct-2507: ../../../model/qwen-3-30b-a3b-instruct-2507/speculative_decoding_eagle3.json
+      gemma-4-26b-a4b-it: ../../../model/gemma-4-26b-a4b-it/speculative_decoding_eagle3.json
+  expert_token_grouping: [grouped, ungrouped]

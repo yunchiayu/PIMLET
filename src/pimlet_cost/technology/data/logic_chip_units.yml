@@ -1,0 +1,53 @@
+mac_fp16: 
+  node_nm: [7, 10, 14]
+  freq_mhz: [1000, 1000, 1000]
+  area_um2: [207.508, 372.249, 682.735]
+  energy_pj: [0.604, 0.923, 1.358]
+  comments: "one mult-add unit"
+
+simd_fp16: 
+  node_nm: [7, 10, 14]
+  freq_mhz: [1000, 1000, 1000]
+  area_um2: [1130.162, 2301.9972, 4401.591]
+  energy_pj: [1.77, 2.709, 3.705]
+  comments: "one tap of simd, including: comparator, adder, multiplier, divider and exponential unit"
+
+# reported from cryo-cacti/fn-cacti
+sram_cell: 
+  area_efficiency: 0.65
+  node_nm: [7, 10, 14,]
+  freq_mhz: [-1,-1, -1, ]
+  area_um2: [0.027, 0.042, 0.050,]
+  energy_pj: [0.008875, 0.0125, 0.016125]
+  comments: "sram cell"
+
+# component-level details
+mult_fp16: 
+  node_nm: [7, 10, 14]
+  freq_mhz: [1000, 1000, 1000]
+  area_um2: [121.543, 208.053, 389.772]
+  energy_pj: [0.349, 0.511, 0.757]
+
+add_fp16: 
+  node_nm: [7, 10, 14]
+  freq_mhz: [1000, 1000, 1000]
+  area_um2: [85.965, 164.196, 292.964]
+  energy_pj: [0.255, 0.411, 0.602]
+
+exp_fp16: 
+  node_nm: [7, 10, 14]
+  freq_mhz: [1000, 1000, 1000]
+  area_um2: [376.204, 709.050, 1636.487]
+  energy_pj: [0.520, 0.837, 1.046]
+
+div_fp16: 
+  node_nm: [7, 10, 14]
+  freq_mhz: [1000, 1000, 1000]
+  area_um2: [514.824, 1166.934, 1990.653]
+  energy_pj: [0.503, 0.739, 1.012]
+
+comp_fp16: 
+  node_nm: [7, 10, 14]
+  freq_mhz: [1000, 1000, 1000]
+  area_um2: [31.626, 53.764, 91.715]
+  energy_pj: [0.143, 0.210, 0.288]

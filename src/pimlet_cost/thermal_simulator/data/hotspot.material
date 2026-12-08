@@ -1,0 +1,48 @@
+# Format:
+#
+# material name
+# material type (solid or fluid)
+# thermal conductivity in W/(m-K)
+# volumetric heat capacity in J/(m^3-K)
+# dynamic viscosity in Pa-s (fluid only)
+
+silicon
+solid
+125.52
+1637990
+
+aluminum
+solid
+225.94
+2484858
+
+copper
+solid
+397.48
+3441900
+
+microbumpLayerTVLSI
+solid
+50.208
+1674500
+
+microbumpLayerTAP2p5D
+solid
+1.6
+2320000
+
+# volumetric heat capacity is not clear from Xylem paper, i re used that of TAP2.5D paper. But, for steady sim, it's fine
+microbumpLayerXylem
+solid
+1.5
+2320000
+
+c4bumpLayer
+solid
+50.208
+1674500
+
+timLayer
+solid
+6.276
+2451200

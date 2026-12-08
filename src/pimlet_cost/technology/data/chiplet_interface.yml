@@ -1,0 +1,24 @@
+# Interface geometry and electrical calibration; all units are explicit below.
+area:
+  # Buffer/ESD source: https://nanocad.ee.ucla.edu/wp-content/papercite-data/pdf/c124.pdf
+  # This node is the reference for buffer and ESD area scaling.
+  process_node_nm: 40
+  component_area_mm2:
+    esd: 32.59e-6
+    buffer: 47.63e-6
+    # our implementation
+    level_shifter: 10.35e-6
+
+# In-house circuit/device simulations
+energy:
+  capacitance:
+    interposer_wire_fF_per_mm: 125
+    esd_fF: 15
+    microbump_fF: 10
+  level_shifter:
+    process_node_nm: 45
+    output_voltage_V: 1.25
+    energy_fJ_per_bit_by_input_voltage_V:
+      0.7: 41.72
+      0.75: 35.3
+      0.8: 33.11

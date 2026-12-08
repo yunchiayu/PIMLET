@@ -1,0 +1,6 @@
+workload: workloads/synthetic.yaml
+system: systems/pimlet.yaml
+# Gemma DSE measures QK and SV without a standalone Softmax stage.
+systems_by_model:
+  gemma-4-26b-a4b-it: systems/pimlet-qk-sv.yaml
+thermal_lookup: ../../thermal/thermal_results_numPIMLET4.json

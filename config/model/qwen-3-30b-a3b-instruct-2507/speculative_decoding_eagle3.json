@@ -1,0 +1,51 @@
+{
+  "schema_version": "eagle3_acceptance_length_v1",
+  "method": "eagle3",
+  "verifier_model": "Qwen/Qwen3-30B-A3B-Instruct-2507",
+  "speculator_model": "RedHatAI/Qwen3-30B-A3B-Instruct-2507-speculator.eagle3",
+  "acceptance_length_semantics": "mean_committed_tokens_per_verification_round",
+  "source": {
+    "project": "vllm-project/speculators",
+    "measurement_scope": "published_model_card_evaluation"
+  },
+  "datasets": {
+    "HE": {
+      "use_case": "Coding",
+      "dataset": "HumanEval",
+      "num_samples": 168
+    },
+    "GM": {
+      "use_case": "Math Reasoning",
+      "dataset": "gsm8k",
+      "num_samples": 80
+    },
+    "CD": {
+      "use_case": "Text Summarization",
+      "dataset": "CNN/Daily Mail",
+      "num_samples": 80
+    }
+  },
+  "acceptance_lengths": {
+    "HE": {
+      "1": 1.81,
+      "2": 2.47,
+      "3": 2.85,
+      "4": 3.13,
+      "5": 3.50
+    },
+    "GM": {
+      "1": 1.87,
+      "2": 2.53,
+      "3": 3.09,
+      "4": 3.57,
+      "5": 3.79
+    },
+    "CD": {
+      "1": 1.58,
+      "2": 1.90,
+      "3": 2.08,
+      "4": 2.16,
+      "5": 2.24
+    }
+  }
+}

@@ -1,0 +1,25 @@
+schema_version: h2llm_device_v1
+
+pim:
+  topology:
+    num_channels: 24
+    num_banks_per_channel: 16
+    num_banks_per_pu: 1
+    num_pu_rows: 4
+    num_bank_rows: 131072
+    row_buffer_size: 16384  # bits
+    num_global_buffer: 32  # rows per channel
+    burst_size: 256  # bits per external burst
+    external_io_datarate: 0.4  # Gbps per external I/O lane
+    pim_burst_size: 512  # bits per internal burst
+
+  gemm:
+    pu_double_buffer_reset_cycles: 1
+
+  technology:
+    logic_process: "40nm"
+    dram_process: "1y-nm"
+
+  inputs:
+    timing_config: timing.yaml
+    energy_config: energy.yaml

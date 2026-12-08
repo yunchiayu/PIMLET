@@ -1,0 +1,6 @@
+name: a6000_2x
+type: xpu
+memory-type: gddr
+peak-compute: 619.4  # TFLOP/s, aggregate.
+peak-bandwidth: 1.5  # TB/s, aggregate.
+memory-capacity-gib: 96

@@ -1,0 +1,37 @@
+# GDDR6 package pin counts and AiM reference-die parameters.
+# AimInfo geometry is in mm unless a key specifies another unit.
+GDDR6PackagePin:
+  total_balls: 180
+  total_valid_balls: 174
+  power_balls: 45
+  ground_balls: 52
+  ck_cmd_addr_A: 19
+  ck_cmd_addr_B: 19
+  ck_cmd_addr_shared: 7
+  data_A: 16
+  data_B: 16
+  nc: 6
+AimInfo:
+  # Equivalent process node for the AiM die (our assumption).
+  equivalent_process_node_nm: 28
+  tccdl_ns: 1
+  # Energy per bit for AiM internal data movement.
+  energy_per_bit_pim_pJ: 0.44
+  page_size_b: 16384
+  die_x: 6.0
+  die_y: 2.83
+  bank_x: 1.344
+  bank_y: 0.354
+  # Includes vertical routing space: 0.1065 = (0.495 - 0.141 * 2) / 2.
+  bank_y_ext: 0.4605
+  pu_x: 1.344
+  pu_y: 0.141
+  cs_x: 6.0
+  cs_y: 0.424
+  bank_num_x: 4
+  bank_num_y: 4
+  gdl_per_bank: 256
+  bank_spacing_x: 0.126
+  bank_spacing_y: 0.495
+  # AiM PIM routing space; PIMLET instead routes in the interposer.
+  vertical_routing_space_pim: 0.272

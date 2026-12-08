@@ -1,0 +1,33 @@
+
+# Layer 0: interposer
+0
+Y
+N
+silicon
+110.0e-06
+interposer.flp
+
+# Layer 1: microbump
+1
+Y
+N
+microbumpLayerXylem
+15.0e-06
+microbump.flp
+
+# Layer 2: logic chip0
+2
+Y
+Y
+silicon
+100.0e-06
+chip.flp
+
+# Layer 3: TIM
+3
+Y
+N
+timLayer
+20.0e-06
+tim.flp
+

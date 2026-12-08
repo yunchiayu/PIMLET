@@ -1,0 +1,16 @@
+"DRAM":
+  "energy":
+    # From H2LLM, ISCA'25:
+    # LPDDR5 interface energy = 7.0 pJ/bit
+    "RD": 7.0 # pJ/bit
+    "WR": 7.0 # pJ/bit
+
+"SRAM":
+  "l2": 0.3 # pJ/bit # from AttAcc, ASPLOS'24
+  "l1": 0.16 # pJ/bit # from AttAcc, ASPLOS'24
+
+"Register": 0.0084375 # pJ/bit # from AttAcc, ASPLOS'24
+
+"MAC": 0.32 # pJ/MAC # from AttAcc, ASPLOS'24
+
+"DQ": 5.5 # pJ/bit # from CENT, ASPLOS'25

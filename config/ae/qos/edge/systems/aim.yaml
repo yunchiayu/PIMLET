@@ -1,0 +1,28 @@
+hardware:
+  a6000:
+    kind: xpu
+    profile: ../../../../hardware/a6000
+    num-device: 1
+  aim:
+    kind: aim
+    profile: ../../../../hardware/aim/param.yaml
+    num-device: 1
+
+mapping:
+  prefill:
+    gemm: [a6000]
+    attention: [a6000]
+  decode:
+    gemm: [a6000, aim]
+    attention: [a6000, aim]
+
+workload:
+  decode:
+    softmax: exclude
+
+scheduling:
+  prefill-decode-scheduling: sequential
+  channel-parallelism:
+    pipeline_parallelism: 1
+  device-parallelism:
+    tensor_parallelism: 1

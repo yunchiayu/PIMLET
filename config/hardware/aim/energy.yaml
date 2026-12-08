@@ -1,0 +1,23 @@
+DRAM:
+  "1y-nm":
+    energy:  # Coefficients for 256-bit bank I/O.
+      ACT: 2950.35  # pJ/cmd, ACT power × tRC = 66.3 × 44.5
+      RD: 2.7  # pJ/bit, RD power × tBL / GDL ≈ 553.15 × 1.25 / 256
+      WR: 2.67  # pJ/bit
+      RD_PIM: 0.44  # pJ/bit, from AttAcc (ASPLOS 2024)
+      WR_PIM: 0.44  # pJ/bit, from AttAcc (ASPLOS 2024)
+
+SRAM:
+  "1y-nm":
+    energy:  # pJ/bit
+      RD: 0.0034
+      WR: 0.0034
+
+PU:
+  "1y-nm":
+    energy:
+      fp16:
+        1: 1.849  # pJ/MAC at a 1 ns logic cycle
+
+DQ:
+  energy: 5.5  # pJ/bit

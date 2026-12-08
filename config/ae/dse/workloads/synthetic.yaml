@@ -1,0 +1,11 @@
+decode:
+  mode: sequential
+models:
+  qwen-3-32b: ../../../model/qwen-3-32b/qwen-3-32b.json
+  qwen-3-30b-a3b-instruct-2507: ../../../model/qwen-3-30b-a3b-instruct-2507/qwen-3-30b-a3b-instruct-2507.json
+  gemma-4-26b-a4b-it: ../../../model/gemma-4-26b-a4b-it/gemma-4-26b-a4b-it.json
+batch_sizes: [1, 4, 16]
+workloads:
+  SILO: {input_seq_len: 512, max_gen_len: 2048}
+  LISO: {input_seq_len: 2048, max_gen_len: 512}
+  LILO: {input_seq_len: 2048, max_gen_len: 2048}

@@ -1,0 +1,36 @@
+hardware:
+  h100:
+    kind: xpu
+    profile: ../../../hardware/h100
+    num-device: 2
+  h100_papi_2of5:
+    kind: xpu
+    profile: ../../../hardware/h100_papi_2of5
+    num-device: 2
+  papi_fc:
+    kind: hbm_pim
+    profile: ../../../hardware/papi/fc.yaml
+    num-device: 2
+  papi_attn:
+    kind: hbm_pim
+    profile: ../../../hardware/papi/attention.yaml
+    num-device: 2
+
+mapping:
+  prefill:
+    gemm: [h100]
+    attention: [h100]
+  decode:
+    gemm: [h100_papi_2of5, papi_fc]
+    attention: [papi_attn]
+
+workload:
+  decode:
+    softmax: exclude
+
+scheduling:
+  prefill-decode-scheduling: sequential
+  channel-parallelism:
+    pipeline_parallelism: 1
+  device-parallelism:
+    tensor_parallelism: 1

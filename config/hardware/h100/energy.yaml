@@ -1,0 +1,16 @@
+"DRAM":
+  "energy":
+    # From AttAcc, ASPLOS'24
+    # RD = WR = energy_ACT + energy_RD/WR_Cell + energy_datapath + energy_TSV + energy_interposer = [0.11 + 0.44 + (1.01 + 1.23) + 0.5 + 0.3] = 3.59 pJ/bit
+    "RD": 3.59 # pJ/bit
+    "WR": 3.59 # pJ/bit
+
+"SRAM":
+  "l2": 0.3 # pJ/bit # from AttAcc, ASPLOS'24
+  "l1": 0.16 # pJ/bit # from AttAcc, ASPLOS'24
+
+"Register": 0.0084375 # pJ/bit # from AttAcc, ASPLOS'24
+
+"MAC": 0.32 # pJ/MAC # from AttAcc, ASPLOS'24
+
+"COMMUNICATION": 1.3 # pJ/bit # from AttAcc, ASPLOS'24

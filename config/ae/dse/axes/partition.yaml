@@ -1,0 +1,124 @@
+label: Partition
+reference: partition-b-gdl-512-rows-16
+palette: ["#2563EB", "#DC2626"]
+designs:
+  - id: partition-a-gdl-128-rows-4
+    value: A
+    topology: {num_banks_per_pu: 1, pim_burst_size: 128, num_pu_rows: 4}
+  - id: partition-a-gdl-128-rows-8
+    value: A
+    topology: {num_banks_per_pu: 1, pim_burst_size: 128, num_pu_rows: 8}
+  - id: partition-a-gdl-128-rows-16
+    value: A
+    topology: {num_banks_per_pu: 1, pim_burst_size: 128, num_pu_rows: 16}
+  - id: partition-a-gdl-128-rows-32
+    value: A
+    topology: {num_banks_per_pu: 1, pim_burst_size: 128, num_pu_rows: 32}
+  - id: partition-a-gdl-128-rows-64
+    value: A
+    topology: {num_banks_per_pu: 1, pim_burst_size: 128, num_pu_rows: 64}
+  - id: partition-a-gdl-256-rows-4
+    value: A
+    topology: {num_banks_per_pu: 1, pim_burst_size: 256, num_pu_rows: 4}
+  - id: partition-a-gdl-256-rows-8
+    value: A
+    topology: {num_banks_per_pu: 1, pim_burst_size: 256, num_pu_rows: 8}
+  - id: partition-a-gdl-256-rows-16
+    value: A
+    topology: {num_banks_per_pu: 1, pim_burst_size: 256, num_pu_rows: 16}
+  - id: partition-a-gdl-256-rows-32
+    value: A
+    topology: {num_banks_per_pu: 1, pim_burst_size: 256, num_pu_rows: 32}
+  - id: partition-a-gdl-256-rows-64
+    value: A
+    topology: {num_banks_per_pu: 1, pim_burst_size: 256, num_pu_rows: 64}
+  - id: partition-a-gdl-512-rows-4
+    value: A
+    topology: {num_banks_per_pu: 1, pim_burst_size: 512, num_pu_rows: 4}
+  - id: partition-a-gdl-512-rows-8
+    value: A
+    topology: {num_banks_per_pu: 1, pim_burst_size: 512, num_pu_rows: 8}
+  - id: partition-a-gdl-512-rows-16
+    value: A
+    topology: {num_banks_per_pu: 1, pim_burst_size: 512, num_pu_rows: 16}
+  - id: partition-a-gdl-512-rows-32
+    value: A
+    topology: {num_banks_per_pu: 1, pim_burst_size: 512, num_pu_rows: 32}
+  - id: partition-a-gdl-512-rows-64
+    value: A
+    topology: {num_banks_per_pu: 1, pim_burst_size: 512, num_pu_rows: 64}
+  - id: partition-a-gdl-1024-rows-4
+    value: A
+    topology: {num_banks_per_pu: 1, pim_burst_size: 1024, num_pu_rows: 4}
+  - id: partition-a-gdl-1024-rows-8
+    value: A
+    topology: {num_banks_per_pu: 1, pim_burst_size: 1024, num_pu_rows: 8}
+  - id: partition-a-gdl-1024-rows-16
+    value: A
+    topology: {num_banks_per_pu: 1, pim_burst_size: 1024, num_pu_rows: 16}
+  - id: partition-a-gdl-1024-rows-32
+    value: A
+    topology: {num_banks_per_pu: 1, pim_burst_size: 1024, num_pu_rows: 32}
+  - id: partition-a-gdl-1024-rows-64
+    value: A
+    topology: {num_banks_per_pu: 1, pim_burst_size: 1024, num_pu_rows: 64}
+  - id: partition-b-gdl-128-rows-4
+    value: B
+    topology: {num_banks_per_pu: 2, pim_burst_size: 128, num_pu_rows: 4}
+  - id: partition-b-gdl-128-rows-8
+    value: B
+    topology: {num_banks_per_pu: 2, pim_burst_size: 128, num_pu_rows: 8}
+  - id: partition-b-gdl-128-rows-16
+    value: B
+    topology: {num_banks_per_pu: 2, pim_burst_size: 128, num_pu_rows: 16}
+  - id: partition-b-gdl-128-rows-32
+    value: B
+    topology: {num_banks_per_pu: 2, pim_burst_size: 128, num_pu_rows: 32}
+  - id: partition-b-gdl-128-rows-64
+    value: B
+    topology: {num_banks_per_pu: 2, pim_burst_size: 128, num_pu_rows: 64}
+  - id: partition-b-gdl-256-rows-4
+    value: B
+    topology: {num_banks_per_pu: 2, pim_burst_size: 256, num_pu_rows: 4}
+  - id: partition-b-gdl-256-rows-8
+    value: B
+    topology: {num_banks_per_pu: 2, pim_burst_size: 256, num_pu_rows: 8}
+  - id: partition-b-gdl-256-rows-16
+    value: B
+    topology: {num_banks_per_pu: 2, pim_burst_size: 256, num_pu_rows: 16}
+  - id: partition-b-gdl-256-rows-32
+    value: B
+    topology: {num_banks_per_pu: 2, pim_burst_size: 256, num_pu_rows: 32}
+  - id: partition-b-gdl-256-rows-64
+    value: B
+    topology: {num_banks_per_pu: 2, pim_burst_size: 256, num_pu_rows: 64}
+  - id: partition-b-gdl-512-rows-4
+    value: B
+    topology: {num_banks_per_pu: 2, pim_burst_size: 512, num_pu_rows: 4}
+  - id: partition-b-gdl-512-rows-8
+    value: B
+    topology: {num_banks_per_pu: 2, pim_burst_size: 512, num_pu_rows: 8}
+  - id: partition-b-gdl-512-rows-16
+    value: B
+    topology: {num_banks_per_pu: 2, pim_burst_size: 512, num_pu_rows: 16}
+  - id: partition-b-gdl-512-rows-32
+    value: B
+    topology: {num_banks_per_pu: 2, pim_burst_size: 512, num_pu_rows: 32}
+  - id: partition-b-gdl-512-rows-64
+    value: B
+    topology: {num_banks_per_pu: 2, pim_burst_size: 512, num_pu_rows: 64}
+  - id: partition-b-gdl-1024-rows-4
+    value: B
+    topology: {num_banks_per_pu: 2, pim_burst_size: 1024, num_pu_rows: 4}
+  - id: partition-b-gdl-1024-rows-8
+    value: B
+    topology: {num_banks_per_pu: 2, pim_burst_size: 1024, num_pu_rows: 8}
+  - id: partition-b-gdl-1024-rows-16
+    value: B
+    topology: {num_banks_per_pu: 2, pim_burst_size: 1024, num_pu_rows: 16}
+  - id: partition-b-gdl-1024-rows-32
+    value: B
+    topology: {num_banks_per_pu: 2, pim_burst_size: 1024, num_pu_rows: 32}
+  - id: partition-b-gdl-1024-rows-64
+    value: B
+    topology: {num_banks_per_pu: 2, pim_burst_size: 1024, num_pu_rows: 64}

@@ -1,0 +1,16 @@
+label: "#GDL"
+reference: gdl-512
+palette: ["#FACC15","#EAB308","#CA8A04","#A16207"]
+designs:
+  - id: gdl-128
+    value: 128
+    topology: {pim_burst_size: 128}
+  - id: gdl-256
+    value: 256
+    topology: {pim_burst_size: 256}
+  - id: gdl-512
+    value: 512
+    topology: {pim_burst_size: 512}
+  - id: gdl-1024
+    value: 1024
+    topology: {pim_burst_size: 1024}

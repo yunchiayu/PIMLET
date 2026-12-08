@@ -1,0 +1,50 @@
+[build-system]
+requires = ["hatchling==1.27.0"]
+build-backend = "hatchling.build"
+
+[project]
+name = "pimlet"
+version = "0.1.0"
+description = "PIMLET architecture modeling and simulation"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "pyyaml==6.0.3",
+]
+
+[project.optional-dependencies]
+cost = ["distro==1.9.0", "matplotlib==3.9.2", "numpy"]
+
+[dependency-groups]
+plotting = ["matplotlib==3.9.2"]
+
+[project.scripts]
+pimlet-run = "cli.run_pimlet:main"
+pimlet-cost = "cli.run_pimlet_cost:main"
+pimlet-dse = "cli.run_ae_dse:main"
+aim-run = "cli.run_aim:main"
+h2llm-run = "cli.run_h2llm:main"
+attacc-run = "cli.run_attacc:main"
+papi-run = "cli.run_papi:main"
+duplex-run = "cli.run_duplex:main"
+edge-baselines-run = "cli.run_ae_edge_baselines:main"
+edge-baselines-plot = "cli.plot_ae_edge_baselines:main"
+fig10 = "cli.run_ae_fig10:main"
+fig11 = "cli.run_ae_fig11:main"
+fig12 = "cli.run_ae_fig12:main"
+fig13 = "cli.run_ae_fig13:main"
+fig14 = "cli.run_ae_fig14:main"
+fig15 = "cli.run_ae_fig15:main"
+qos-capacity = "cli.run_ae_qos_capacity:main"
+speculative-decoding = "cli.run_ae_speculative_decoding:main"
+server-baselines-run = "cli.run_ae_server_baselines:main"
+server-baselines-plot = "cli.plot_ae_server_baselines:main"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/workload", "src/xpu", "src/pimlet", "src/pimlet_cost", "src/gddr_pim", "src/hbm_pim", "src/inference", "src/ae", "src/cli"]
+
+# The HotSpot executable is built locally.
+exclude = ["src/pimlet_cost/thermal_simulator/bin/hotspot"]
+
+[tool.uv]
+default-groups = ["plotting"]

@@ -1,0 +1,15 @@
+edge:
+  workload: edge/workloads/synthetic.yaml
+  systems:
+    a6000_2x: {kv_domain: a6000_2x}
+    aim: {kv_domain: aim}
+    h2llm: {kv_domain: h2llm}
+    pimlet: {kv_domain: pimlet}
+server:
+  workload: server/workloads/synthetic.yaml
+  systems:
+    h100_2x: {kv_domain: h100_2x}
+    attacc: {kv_domain: attacc}
+    duplex: {kv_domain: duplex}
+    papi: {kv_domain: papi_attn, assumed_weight_domain: papi_fc}
+    pimlet: {kv_domain: pimlet}

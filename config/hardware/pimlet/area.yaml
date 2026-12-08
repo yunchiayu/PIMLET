@@ -1,0 +1,54 @@
+PU:
+  "7nm":
+    "area": # um^2/MAC
+      fp16: # cycle_time: area
+        1: 207.508 # MUL + ADD = 121.543 + 85.965 = 207.508 um^2/MAC
+  "10nm":
+    "area": # um^2
+      fp16: # cycle_time: area
+        1: 372.249 # MUL + ADD = 208.053 + 164.196 = 372.249 um^2/MAC
+  "14nm":
+    "area": # um^2
+      fp16: # cycle_time: area
+        1: 682.736 # MUL + ADD = 389.772 + 292.964 = 682.736 um^2/MAC
+SIMD:
+  "7nm":
+    "area": # um^2
+      fp16:
+        # cycle_time: area (um^2)
+        1:
+          MUL: 121.543 # um^2/MUL
+          ADD: 85.965 # um^2/ADD
+          EXP: 376.204 # um^2/EXP
+          DIV: 514.824 # um^2/DIV
+          COMP: 31.626 # um^2/COMP
+  "10nm":
+    "area": # um^2/MAC
+      fp16: # cycle_time: area
+        1: 
+          MUL: 208.053 # um^2/MUL
+          ADD: 164.196 # um^2/ADD
+          EXP: 709.050 # um^2/EXP
+          DIV: 1166.934 # um^2/DIV
+          COMP: 53.764 # um^2/COMP
+  "14nm":
+    "area": # um^2/MAC
+      fp16: # cycle_time: area
+        1:
+          MUL: 389.772 # um^2/MUL
+          ADD: 292.964 # um^2/ADD
+          EXP: 1636.487 # um^2/EXP
+          DIV: 1990.653 # um^2/DIV
+          COMP: 91.715 # um^2/COMP
+
+SRAM:
+  "7nm":
+    "area": # um^2
+      "bit": 0.027 # 0.027 um^2/bit / 0.65 cell_density
+  "10nm":
+    "area": # um^2
+      "bit": 0.04 # 0.04 um^2/bit / 0.65 cell_density
+  "14nm":
+    "area": # um^2
+      "bit": 0.0499 # 0.0499 um^2/bit / 0.65 cell_density
+  

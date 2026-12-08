@@ -1,0 +1,24 @@
+hardware:
+  h100_2x:
+    kind: xpu
+    profile: ../../../../hardware/h100_2x
+    num-device: 2 # Two pipeline stages, each modeled as an aggregate H100x2.
+
+mapping:
+  prefill:
+    gemm: [h100_2x]
+    attention: [h100_2x]
+  decode:
+    gemm: [h100_2x]
+    attention: [h100_2x]
+
+workload:
+  decode:
+    softmax: exclude
+
+scheduling:
+  prefill-decode-scheduling: sequential
+  channel-parallelism:
+    pipeline_parallelism: 1
+  device-parallelism:
+    tensor_parallelism: 1

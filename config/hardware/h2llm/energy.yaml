@@ -1,0 +1,23 @@
+DRAM:
+  "1y-nm":
+    energy:
+      ACT: 2950.35  # pJ per command
+      RD: 1.5  # pJ/bit
+      WR: 1.5  # pJ/bit
+      RD_PIM: 0.88  # pJ/bit, includes the HB interface
+      WR_PIM: 0.88  # pJ/bit, includes the HB interface
+
+SRAM:
+  "40nm":
+    energy:
+      RD: 0.027  # pJ/bit
+      WR: 0.027  # pJ/bit
+
+PU:
+  "40nm":
+    energy:
+      fp16:
+        1.67: 1.075  # pJ/MAC
+
+DQ:
+  energy: 5.5  # pJ/bit

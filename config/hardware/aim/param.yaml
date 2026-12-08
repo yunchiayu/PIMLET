@@ -1,0 +1,22 @@
+schema_version: aim_device_v1
+
+pim:
+  topology:
+    num_channels: 24  # Per device.
+    num_banks_per_channel: 16
+    row_buffer_size: 16384  # bits
+    num_bank_rows: 16384
+    burst_size: 256  # bits per external burst
+    pim_burst_size: 256  # bits per internal burst
+    external_io_datarate: 1.0  # Gbps per external I/O lane
+    num_banks_per_pu: 1
+    num_pu_rows: 1
+    num_global_buffer: 1  # Rows per channel.
+
+  technology:
+    logic_process: "1y-nm"
+    dram_process: "1y-nm"
+
+  inputs:
+    energy_config: energy.yaml
+    timing_config: timing.yaml

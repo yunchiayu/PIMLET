@@ -1,0 +1,6 @@
+"name": "h100"
+"type": "xpu"
+"memory-type": "hbm"
+"peak-compute": 989.4 # TFLOPS
+"peak-bandwidth": 3.352 # TB/s
+"memory-capacity-gib": 80 # Nominal GB interpreted as GiB for capacity experiments

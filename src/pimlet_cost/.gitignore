@@ -1,0 +1,29 @@
+# Simulation and analysis outputs at any depth.
+result/
+results/
+output/
+outputs/
+runs*/
+*.steady
+*.log
+
+# Generated figures, including plots saved beside scripts.
+fig/
+figs/
+figure/
+figures/
+*.svg
+*.png
+*.pdf
+*.eps
+
+# Local agent experiments and generated reports.
+/agent/
+agent_output/
+agent_outputs/
+agent_report/
+agent_reports/
+
+# Python-generated files.
+__pycache__/
+*.py[cod]

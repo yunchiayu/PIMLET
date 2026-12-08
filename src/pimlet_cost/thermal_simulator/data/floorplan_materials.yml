@@ -1,0 +1,8 @@
+# Per-block material properties used in generated floorplans.
+dummy:
+  # Resin epoxy filler: https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=10922775
+  heat_capacity_J_per_m3K: 1350000
+  resistivity_mK_per_W: 1.0
+silicon:
+  heat_capacity_J_per_m3K: 1637990
+  conductivity_W_per_mK: 125.52

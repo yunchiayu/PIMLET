@@ -1,0 +1,23 @@
+schema_version: hbm_pim_device_v1
+kernel_role: gemm
+pim:
+  topology:
+    num_stacks: 2
+    num_dies_per_stack: 8
+    num_pch_per_die: 8
+    num_banks_per_pch: 12 # Active FC banks per pCH
+    num_bank_rows: 16384
+    row_buffer_size: 8192 # bits per bank row
+    internal_io_width: 256 # bits per internal burst
+    burst_size: 256 # bits per external burst
+    external_io_width: 1024 # bits per stack interface
+    external_io_datarate: 5.364542696142176 # Gbps per lane
+    global_buffer_rows: 4
+    num_banks_per_pu: 1
+    num_pu_rows: 4
+  technology:
+    dram_process: 1y-nm
+    logic_process: 1y-nm
+  inputs:
+    timing_config: timing.yaml
+    energy_config: energy.yaml

@@ -1,0 +1,7 @@
+model_config_path: ../../model/qwen-3-4b/qwen-3-4b.json
+batch_size: 1
+input_seq_len: 2048
+max_gen_len: 512
+
+decode:
+  mode: sequential

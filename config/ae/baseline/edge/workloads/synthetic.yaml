@@ -1,0 +1,16 @@
+decode:
+  mode: sequential
+reference: pimlet
+systems:
+  a6000_2x: ../systems/a6000_2x.yaml
+  aim: ../systems/aim.yaml
+  h2llm: ../systems/h2llm.yaml
+  pimlet: ../systems/pimlet.yaml
+models:
+  qwen-3-4b: ../../../../model/qwen-3-4b/qwen-3-4b.json
+  olmo-1b: ../../../../model/olmo-1b/olmo-1b.json
+batch_sizes: [1, 4, 16]
+workloads:
+  SILO: {input_seq_len: 512, max_gen_len: 2048}
+  LISO: {input_seq_len: 2048, max_gen_len: 512}
+  LILO: {input_seq_len: 2048, max_gen_len: 2048}

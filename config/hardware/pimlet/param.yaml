@@ -1,0 +1,26 @@
+schema_version: pimlet_device_v1
+pim:
+  topology:
+    row_buffer_size: 16384
+    num_bank_rows: 16384
+    burst_size: 256
+    external_io_datarate: 1.0 # Gbps per external I/O lane
+    pim_burst_size: 512
+    num_banks_per_pimlet: 16
+    num_global_buffer: 128 # Rows per PIMLET in each global buffer.
+    weight_buffer_rows_per_bank: 16
+    num_banks_per_pu: 2
+    num_pu_rows: 16
+    num_pimlets_per_channel: 4
+    num_channels: 24 # Per device.
+    num_gprs: 32
+    simd_width: 64
+  gemm:
+    pu_double_buffer_reset_cycles: 1
+  technology:
+    logic_process: 10nm
+    dram_process: 1y-nm
+  inputs:
+    energy_config: energy.yaml
+    timing_config: timing.yaml
+    area_config: area.yaml

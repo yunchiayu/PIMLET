@@ -1,0 +1,14 @@
+"DRAM": # 1y-nm
+  "energy":
+    "RD": 2.7 # pJ/bit # from CENT, ASPLOS'25
+    "WR": 2.67 # pJ/bit # from CENT, ASPLOS'25
+
+"SRAM":
+  "l2": 0.3 # pJ/bit # from AttAcc, ASPLOS'24
+  "l1": 0.16 # pJ/bit # from AttAcc, ASPLOS'24
+
+"Register": 0.0084375 # pJ/bit # from AttAcc, ASPLOS'24
+
+"MAC": 0.32 # pJ/MAC # from AttAcc, ASPLOS'24
+
+"DQ": 5.5 # pJ/bit # from CENT, ASPLOS'25

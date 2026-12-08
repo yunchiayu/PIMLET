@@ -1,0 +1,16 @@
+label: "Local Weight Buffer Size (KB/GEMM)"
+reference: lb-128
+palette: ["#60A5FA","#3B82F6","#2563EB","#1D4ED8"]
+designs:
+  - id: lb-8
+    value: 8
+    topology: {weight_buffer_rows_per_bank: 1}
+  - id: lb-32
+    value: 32
+    topology: {weight_buffer_rows_per_bank: 4}
+  - id: lb-128
+    value: 128
+    topology: {weight_buffer_rows_per_bank: 16}
+  - id: lb-512
+    value: 512
+    topology: {weight_buffer_rows_per_bank: 64}

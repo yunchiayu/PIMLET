@@ -1,0 +1,19 @@
+label: "GB Size (KB)"
+reference: gb-512
+palette: ["#9CA3AF","#6B7280","#4B5563","#374151","#111827"]
+designs:
+  - id: gb-32
+    value: 32
+    topology: {num_global_buffer: 8}
+  - id: gb-128
+    value: 128
+    topology: {num_global_buffer: 32}
+  - id: gb-512
+    value: 512
+    topology: {num_global_buffer: 128}
+  - id: gb-2048
+    value: 2048
+    topology: {num_global_buffer: 512}
+  - id: gb-4096
+    value: 4096
+    topology: {num_global_buffer: 1024}

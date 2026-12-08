@@ -1,0 +1,31 @@
+hardware:
+  h100:
+    kind: xpu
+    profile: ../../../hardware/h100_gddr
+    num-device: 2
+  pimlet:
+    kind: pimlet
+    profile: ../../../hardware/pimlet/param.yaml
+    num-device: 2
+    overrides:
+      topology:
+        num_global_buffer: 768
+
+mapping:
+  prefill:
+    gemm: [h100]
+    attention: [h100]
+  decode:
+    gemm: [h100, pimlet]
+    attention: [h100, pimlet]
+
+workload:
+  decode:
+    softmax: include
+
+scheduling:
+  prefill-decode-scheduling: overlapped
+  channel-parallelism:
+    pipeline_parallelism: 1
+  device-parallelism:
+    tensor_parallelism: 1

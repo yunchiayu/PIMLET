@@ -1,0 +1,31 @@
+hardware:
+  a6000:
+    kind: xpu
+    profile: ../../../../hardware/a6000
+    num-device: 1
+  pimlet:
+    kind: pimlet
+    profile: ../../../../hardware/pimlet/param.yaml
+    num-device: 1
+    overrides:
+      topology:
+        num_pimlets_per_channel: 1
+
+mapping:
+  prefill:
+    gemm: [a6000]
+    attention: [a6000]
+  decode:
+    gemm: [a6000, pimlet]
+    attention: [a6000, pimlet]
+
+workload:
+  decode:
+    softmax: include
+
+scheduling:
+  prefill-decode-scheduling: sequential
+  channel-parallelism:
+    pipeline_parallelism: 1
+  device-parallelism:
+    tensor_parallelism: 1
